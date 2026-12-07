@@ -40,6 +40,9 @@ export const WelcomeSection = ({
         {invitation.kicker}
       </p>
       <p className="mt-3 font-serif text-lg text-ink/75">{couple.displayNames}</p>
+      <p className="mt-5 max-w-md font-serif text-lg leading-relaxed text-ink/80">
+        {invitation.welcome}
+      </p>
       <div className="mt-10 flex flex-col items-center gap-3">
         <button
           type="button"

@@ -14,14 +14,14 @@ export const GiftsSection = () => {
         </p>
         <div className="mt-10 inline-flex flex-col items-center rounded-2xl border border-burgundy/25 bg-burgundy/[0.04] px-8 py-6">
           <p className="font-display text-[10px] tracking-[0.28em] text-burgundy uppercase">
-            Wedding gift envelope
+            A note on gifts
           </p>
           <p className="mt-2 font-script text-3xl text-burgundy">
             Your presence is the gift
           </p>
           <p className="mt-2 max-w-xs font-serif text-sm leading-relaxed text-ink/70">
-            Monetary blessings may be placed in the envelope at the reception,
-            should you wish to honor us in that way.
+            Please, no boxed or physical gifts. A monetary blessing is welcome
+            if you wish to honor us in that way.
           </p>
         </div>
       </div>

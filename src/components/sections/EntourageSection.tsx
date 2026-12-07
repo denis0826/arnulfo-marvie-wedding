@@ -86,7 +86,7 @@ export const EntourageSection = () => {
       </div>
 
       <div className="mt-12">
-        <GroupGrid groups={entourage.honorAttendants} columns="two" />
+        <GroupGrid groups={entourage.honorAttendants} columns="three" />
       </div>
 
       <div className="mt-12">

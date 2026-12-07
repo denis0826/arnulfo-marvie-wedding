@@ -49,7 +49,7 @@ export const verse = {
 export const invitation = {
   kicker: "Our forever begins…",
   welcome:
-    "Together with our families, we invite you to celebrate the beginning of our forever.",
+    "With thanksgiving to God, and together with our parents, it is with joy that we invite you to a celebration of love as we are united in marriage.",
   storyLead: "Two lives, one vow, and a joy we cannot keep to ourselves.",
   story:
     "What began as an ordinary meeting grew into a love we now commend to God. Through quiet faithfulness, shared laughter, and the grace that carried us here, we found a home in each other.",
@@ -134,12 +134,11 @@ export const events: ScheduleEvent[] = [
 ];
 
 export const attire = {
-  theme: "Vintage Elegance",
+  theme: "Strictly Formal",
   intro:
-    "We would love to see our family and friends dress up with us. Please come in formal attire that honors our Vintage Elegance theme.",
-  ladies:
-    "Formal attire in shades of Nude, Olive Green, or Moss Green.",
-  gentlemen: "Black suit and bow tie.",
+    "We would love to see our family and friends dress up with us. The dress code is strictly formal, in keeping with our Vintage Elegance celebration.",
+  ladies: "Floor-length gown in shades of Nude, Olive Green, or Moss Green.",
+  gentlemen: "Black suit, white dress shirt, and black bow tie.",
   palette: [
     { name: "Nude", hex: "#DCC3A8" },
     { name: "Olive Green", hex: "#5A6B3A" },
@@ -227,8 +226,8 @@ export const menuCourses = [
 
 export const gifts = {
   intro:
-    "More than anything, we just want to celebrate, dance, and make unforgettable memories with you on our big day.",
-  body: "Should you wish to bless our union with a gift, a monetary contribution toward our future together would mean the world to us. A wedding gift envelope will be available at the reception.",
+    "Your presence at our wedding is the greatest gift we could ask for.",
+  body: "As we will be returning to Australia after our celebration, we kindly request no boxed or physical gifts. Should you wish to bless us further, a monetary gift would be deeply appreciated as we begin this new chapter together. Your love and support mean the world to us.",
 };
 
 export const entourage = {
@@ -252,14 +251,17 @@ export const entourage = {
           "Hon. Judge Conrado Estreller Jr.",
           "Hon. Julian Gatuslao",
           "Hon. Myco Eliver",
-          "Dr. Ronel Sapuan",
+          "Dr. Ronel Sapu-an",
           "Engr. Charles Diño",
           "Engr. Jesus Verde",
           "Engr. Mayo Pelagio",
           "Engr. Patrick Mabag",
           "Engr. Regie Calvo",
           "Engr. Ritchie Nillos",
+          "Engr. Christopher Taclobos",
           "SPO4 Miguelito Garque",
+          "Mr. Jess Mar Lozada",
+          "Mr. Louie Adon",
           "Mr. Paterno Tuhao Jr.",
           "Mr. Edward Verzosa",
           "Mr. Eliodoro Examen",
@@ -268,11 +270,13 @@ export const entourage = {
           "Mr. Lorenzo Eliver",
           "Mr. Lorenzo Tumbis",
           "Mr. Louie Eliver",
-          "Mr. Pablo Verzosa",
+          "Mr. Pablito Verzosa",
           "Mr. Regino Jose Presillas",
           "Mr. Rey Guerra",
           "Mr. Woonseok Chae",
           "Mr. Roberto Segovia",
+          "Mr. Truman Baling",
+          "Mr. Donald Decatoria Sr.",
         ],
       },
       {
@@ -286,9 +290,12 @@ export const entourage = {
           "Mrs. Rose Cordero",
           "Engr. Ma. Lina Bautista",
           "Engr. Glia Mabag",
-          "Engr. Ma. Zella Lasola",
+          "Engr. Ma Zella Lasola",
           "Engr. Amelita Baculna",
-          "Mrs. Lea Garque",
+          "Mrs. Karla Salvallon",
+          "Mrs. Leah Garque",
+          "Mrs. Rachel Ann Piansay-Peralta",
+          "Mrs. Joan Adon",
           "Mrs. Ofelia Kepros",
           "Mrs. Sugar Tongson",
           "Engr. Ma. Cecilia Quilab",
@@ -301,7 +308,9 @@ export const entourage = {
           "Mrs. Juanita Escalante",
           "Mrs. Elma Guerra",
           "Mrs. Helen Bajada",
-          "Mrs. Suzzette Segovia",
+          "Mrs. Suzette Segovia",
+          "Mrs. Gesila Talisay",
+          "Mrs. Ma. Leah Decatoria",
         ],
       },
     ],
@@ -315,10 +324,14 @@ export const entourage = {
       title: "Maid of Honor",
       names: ["Dr. Tanya Julyn Paez"],
     },
+    {
+      title: "Man of Honor",
+      names: ["Mr. Dave Tajanlangit"],
+    },
   ],
   weddingParty: [
     {
-      title: "Grooms Women",
+      title: "Groomswomen",
       names: [
         "Ms. Lyrine Ortiz",
         "Ms. Jordan Carson",
@@ -326,7 +339,7 @@ export const entourage = {
       ],
     },
     {
-      title: "Brides Men",
+      title: "Bridesmen",
       names: [
         "Mr. Justine Yee",
         "Mr. Prins Gesulgon",
@@ -365,7 +378,7 @@ export const entourage = {
         "Ms. Farrah May Carcedo",
         "Ms. Kadek Devi Widiadyani",
         "Ms. Mikaela Chanelle Eliver",
-        "Ms. Ma. Jean Eliver",
+        "Ms. Ma. Jean Vanguardia",
         "Ms. Mutia Ardelia Hakim",
         "Ms. Rina June Pasustento",
         "Ms. Vanessa Aurelia Matthew",
@@ -401,11 +414,11 @@ export const entourage = {
       names: ["Callyx Javier Tupas"],
     },
     {
-      title: "Bible Bearer",
+      title: "Coin Bearer",
       names: ["Peter William Verzosa"],
     },
     {
-      title: "Coin Bearer",
+      title: "Bible Bearer",
       names: ["Khyle Caleb Liu"],
     },
   ],
@@ -416,6 +429,7 @@ export const entourage = {
       "Amhira Lightzane Agbuya",
       "Adrianna Gale Braca",
       "Khylie Calen Liu",
+      "Reilah Katniss Guerra",
       "Zephyra Drae Decatoria",
       "Zsophia Elise Tiña",
       "Cylvi Darzelle Tupas",
@@ -439,7 +453,7 @@ export const faqs = [
   {
     question: "What should I wear?",
     answer:
-      "Vintage Elegance. Ladies: formal attire in nude, olive green, or moss green. Gentlemen: black suit and bow tie. Please avoid white, ivory, and burgundy.",
+      "Strictly formal. Ladies: a floor-length gown in nude, olive green, or moss green. Gentlemen: black suit, white dress shirt, and black bow tie. Please avoid white, ivory, and burgundy.",
   },
   {
     question: "Can I bring a guest?",
@@ -467,49 +481,13 @@ export const faqs = [
   },
 ];
 
-export const gallery: Record<string, { src: string; alt: string }> = {
+export const gallery = {
   welcome: {
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80",
-    alt: "Couple standing together on their wedding day",
+    src: "/photos/arnulfo-marvie-crossing.jpg",
+    alt: "Arnulfo Jr and Marvie Dane walking hand in hand across a city street",
   },
   story: {
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80",
-    alt: "Couple standing together in warm light",
-  },
-  schedule: {
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=80",
-    alt: "Wedding table with ivory flowers and greenery",
-  },
-  attire: {
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=80",
-    alt: "Wedding table with ivory flowers and greenery",
-  },
-  stay: {
-    src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1800&q=80",
-    alt: "Hotel pool and gardens at dusk",
-  },
-  transport: {
-    src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1800&q=80",
-    alt: "Resort grounds for guests traveling in",
-  },
-  menu: {
-    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80",
-    alt: "Plated dinner at an elegant reception",
-  },
-  gifts: {
-    src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1800&q=80",
-    alt: "Ivory floral bouquet with greenery",
-  },
-  entourage: {
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80",
-    alt: "The couple on their wedding day",
-  },
-  rsvp: {
-    src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1800&q=80",
-    alt: "Bouquet and invitation details",
-  },
-  faq: {
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=80",
-    alt: "Candlelit reception tablescape",
+    src: "/photos/arnulfo-marvie-doors.jpg",
+    alt: "Arnulfo Jr and Marvie Dane standing together in a sunlit stone doorway",
   },
 };
