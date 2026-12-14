@@ -137,11 +137,13 @@ export const attire = {
   theme: "Strictly Formal",
   intro:
     "We would love to see our family and friends dress up with us. The dress code is strictly formal, in keeping with our Vintage Elegance celebration.",
-  ladies: "Floor-length gown in shades of Nude, Olive Green, or Moss Green.",
+  ladies:
+    "Floor-length gown in shades of Brown, Nude, Sage Green, or Moss Green.",
   gentlemen: "Black suit, white dress shirt, and black bow tie.",
   palette: [
+    { name: "Brown", hex: "#8B5E3C" },
     { name: "Nude", hex: "#DCC3A8" },
-    { name: "Olive Green", hex: "#5A6B3A" },
+    { name: "Sage Green", hex: "#9CAF88" },
     { name: "Moss Green", hex: "#6E7F4A" },
   ],
   avoid: [
@@ -415,11 +417,11 @@ export const entourage = {
     },
     {
       title: "Coin Bearer",
-      names: ["Peter William Verzosa"],
+      names: ["Khyle Caleb Liu"],
     },
     {
       title: "Bible Bearer",
-      names: ["Khyle Caleb Liu"],
+      names: ["Peter William Verzosa"],
     },
   ],
   flowerGirls: {
@@ -453,7 +455,7 @@ export const faqs = [
   {
     question: "What should I wear?",
     answer:
-      "Strictly formal. Ladies: a floor-length gown in nude, olive green, or moss green. Gentlemen: black suit, white dress shirt, and black bow tie. Please avoid white, ivory, and burgundy.",
+      "Strictly formal. Ladies: a floor-length gown in brown, nude, sage green, or moss green. Gentlemen: black suit, white dress shirt, and black bow tie. Please avoid white, ivory, and burgundy.",
   },
   {
     question: "Can I bring a guest?",

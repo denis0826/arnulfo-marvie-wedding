@@ -26,7 +26,7 @@ export const AttireSection = () => {
         <p className="mb-4 text-center font-display text-[11px] tracking-[0.28em] text-burgundy uppercase">
           Palette for guests
         </p>
-        <div className="flex justify-center gap-6">
+        <div className="flex flex-wrap justify-center gap-5">
           {attire.palette.map((color) => (
             <div key={color.name} className="flex flex-col items-center gap-2">
               <span
