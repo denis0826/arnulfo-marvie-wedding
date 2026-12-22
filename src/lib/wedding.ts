@@ -485,8 +485,8 @@ export const faqs = [
 
 export const gallery = {
   welcome: {
-    src: "/photos/arnulfo-marvie-crossing.jpg",
-    alt: "Arnulfo Jr and Marvie Dane walking hand in hand across a city street",
+    src: "/photos/arnulfo-marvie-sidewalk.jpg",
+    alt: "Arnulfo Jr and Marvie Dane standing together on a city sidewalk",
   },
   story: {
     src: "/photos/arnulfo-marvie-doors.jpg",
