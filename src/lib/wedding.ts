@@ -149,7 +149,6 @@ export const attire = {
   avoid: [
     { name: "White", hex: "#F7F4EF" },
     { name: "Ivory", hex: "#EDE4D4" },
-    { name: "Burgundy", hex: "#6B2430" },
   ],
   shoes:
     "Anyag is a leisure farm with gardens and lawn. Ladies, please choose block heels, wedges, or elegant flats rather than stilettos.",
@@ -338,6 +337,7 @@ export const entourage = {
         "Ms. Lyrine Ortiz",
         "Ms. Jordan Carson",
         "Ms. Alexa Marie Verzosa",
+        "Ms. Kohagi Arai",
       ],
     },
     {
@@ -455,7 +455,7 @@ export const faqs = [
   {
     question: "What should I wear?",
     answer:
-      "Strictly formal. Ladies: a floor-length gown in brown, nude, sage green, or moss green. Gentlemen: black suit, white dress shirt, and black bow tie. Please avoid white, ivory, and burgundy.",
+      "Strictly formal. Ladies: a floor-length gown in brown, nude, sage green, or moss green. Gentlemen: black suit, white dress shirt, and black bow tie. Please avoid white and ivory.",
   },
   {
     question: "Can I bring a guest?",
